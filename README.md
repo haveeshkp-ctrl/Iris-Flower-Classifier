@@ -34,9 +34,9 @@ their physical measurements.
 
 | Model | Accuracy |
 |---|---|
-| Baseline | Add actual result |
-| KNN | Add actual result |
-| Decision Tree | Add actual result |
+| Baseline | 33.33% |
+| KNN | 100% |
+| Decision Tree | 96.67% |
 
 ## Evaluation
 
